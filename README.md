@@ -2,7 +2,7 @@
 
 **Software Developer | Java & Spring Boot | Go | Python & Django | Generative and Agentic AI**
 
-I have approximately 15 years of experience in Java and enterprise application development. I am extending that foundation into Go, Python/Django, modern full-stack technologies, and AI application engineering through hands-on projects.
+I have more than 15 years of experience in Java and enterprise application development. I am extending that foundation into Go, Python/Django, modern full-stack technologies, and AI application engineering through hands-on projects.
 
 I'm interested in backend and full-stack engineering opportunities in Canada, particularly in retail, healthcare, media, transportation, logistics, and public-sector technology.
 
